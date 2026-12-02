@@ -1,7 +1,7 @@
 ## Interface: 120107, 50504, 20506, 11509, 16001
 ## Title: Directed By Robert B. Weide
 ## Author: LenweSaralonde
-## Version: 1.2.5
+## Version: 1.2.6
 ## IconTexture: Interface\AddOns\DirectedByRobertBWeide\DirectedByRobertBWeide.blp
 ## Notes: Plays the end credits from "Curb Your Enthusiasm" when you die.
 ## Category-enUS: Other

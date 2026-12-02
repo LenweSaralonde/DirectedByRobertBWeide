@@ -1,6 +1,10 @@
 Changelog
 =========
 
+v1.2.6
+------
+* Updated for WoW Midnight 12.1.7.
+
 v1.2.5
 ------
 * Updated for WoW Midnight 12.1.5 and WoW Forever beta 1.60.1.
